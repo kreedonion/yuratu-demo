@@ -1,0 +1,16 @@
+{
+  "name": "БФ «ЮРАТУ (ЛЮБОВЬ)» — Платформа учёта помощи",
+  "short_name": "ЮРАТУ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#0d4cd3",
+  "icons": [
+    {
+      "src": "./assets/figma/brand-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
